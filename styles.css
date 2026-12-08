@@ -63,3 +63,12 @@
     height: 58px;
   }
 }
+
+/* Il nome determina la larghezza della seconda riga del marchio. */
+.logo small.discipline-logo {
+  contain: inline-size;
+  font-size: .33em;
+  letter-spacing: .06em;
+  white-space: nowrap;
+  text-align-last: justify;
+}
